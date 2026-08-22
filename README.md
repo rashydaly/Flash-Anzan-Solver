@@ -1,31 +1,33 @@
 # Flash Anzan Solver
 
-**Flash Anzan Solver** is a high-speed Chrome extension designed for automated numerical recognition and solving. Built for extreme speeds, it leverages an optimized local OCR engine combined with advanced image preprocessing techniques to capture and process digits with near-perfect accuracy[cite: 13].
+**Flash Anzan Solver** is a high-performance Chrome extension designed for automated puzzle extraction, calculation, and auto-filling on fast-paced mental arithmetic or puzzle platforms. 
+
+Instead of heavy or slow external OCR methods, this extension features a **Direct DOM Extractor** engine. By parsing live mathematical elements directly from the webpage DOM (such as numbers, operators, and rendered mathematical structures), it achieves near-instantaneous and precise puzzle recognition at extreme speeds.
 
 ---
 
 ## Key Features
 
-* **Optimized Local OCR Engine:** Tailored specifically for fast and reliable numerical recognition[cite: 13].
-* **Advanced Image Preprocessing:** Features **3.5x scaling** and **high-contrast binarization** to ensure near-perfect digit accuracy even under extreme operational speeds[cite: 13].
-* **Manifest Version 3 Architecture:** Built on modern Chrome extension standards utilizing service workers and content scripts[cite: 13].
-* **Modular Structure:** Clean separation of concerns with dedicated background scripts, UI popups, and a custom math solving engine[cite: 13].
+* **Direct DOM Extraction:** Swiftly reads puzzle modes and mathematical expressions straight from live DOM elements without relying on heavy image-processing workflows.
+* **Smart Math Engine (`solver.js`):** Instantly processes and solves targeted numerical problems and expressions.
+* **Manifest Version 3 Architecture:** Built on modern Chrome extension standards, utilizing background service workers and content scripts[cite: 13].
+* **Modular Structure:** Clean codebase split into background workers, interactive popup interfaces, content scripts, and a core math engine[cite: 13].
 
 ---
 
 ## Project Structure
 
 * `manifest.json` — Extension configuration and Manifest V3 permissions[cite: 13]
-* `background.js` — Background service worker handling extension state and messaging[cite: 13]
-* `content.js` — Content script for page interaction and data extraction[cite: 13]
-* `solver.js` — Core mathematics and calculation engine[cite: 13]
-* `popup.html` / `popup.css` / `popup.js` — Extension popup interface and controls[cite: 13]
+* `background.js` — Background service worker managing extension state and runtime messaging[cite: 13]
+* `content.js` — Content script responsible for DOM inspection, text extraction, and input auto-filling[cite: 13]
+* `solver.js` — Core calculation engine for computing solutions[cite: 13]
+* `popup.html` / `popup.css` / `popup.js` — Extension user interface popup controls and state binding[cite: 13]
 
 ---
 
 ## Installation & Usage
 
-1. Open Google Chrome and go to `chrome://extensions/`.
-2. Enable **Developer mode** in the top-right corner.
+1. Open Google Chrome and navigate to `chrome://extensions/`.
+2. Enable **Developer mode** using the toggle in the top-right corner.
 3. Click **Load unpacked** and select the folder containing the Flash Anzan Solver extension files.
-4. Open your target application or game page, launch the extension popup, and let the OCR engine process numbers instantly[cite: 13].
+4. Open your target game or puzzle page, trigger the extension popup, and watch it extract and solve instantly[cite: 13].
